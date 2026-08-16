@@ -1,0 +1,40 @@
+table dim_season
+	lineageTag: b7748909-c58e-4268-ad0f-133e17874c5c
+
+	column season_id
+		dataType: int64
+		isHidden
+		lineageTag: 04aeecf1-e0a7-43b9-83a9-4eb8d34d3215
+		summarizeBy: none
+		sourceColumn: season_id
+
+	column season_label
+		dataType: string
+		lineageTag: 8ecf87d8-0157-4812-bc61-1b3125028005
+		sourceColumn: season_label
+		sortByColumn: start_year
+
+	column start_year
+		dataType: int64
+		isHidden
+		lineageTag: 385803e8-3b9a-46c1-b43f-434cdf4bc844
+		summarizeBy: none
+		sourceColumn: start_year
+
+	column end_year
+		dataType: int64
+		isHidden
+		lineageTag: 474909be-3b86-456e-8092-f68599be83c7
+		summarizeBy: none
+		sourceColumn: end_year
+
+	partition dim_season-partition = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\\Users\\olivi\\Documents\\repos\\NBA_Lineup_Analytics_Platform\\data\\exports_powerbi\\dim_season.csv"),[Delimiter=",", Columns=4, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"season_id", Int64.Type}, {"season_label", type text}, {"start_year", Int64.Type}, {"end_year", Int64.Type}})
+				in
+				    #"Changed Type"
+

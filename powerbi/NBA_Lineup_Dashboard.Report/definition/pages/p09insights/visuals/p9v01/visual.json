@@ -1,0 +1,55 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
+  "name": "p9v01",
+  "position": {
+    "x": 0,
+    "y": 183.82978723404256,
+    "z": 1000,
+    "height": 100.18237082066869,
+    "width": 319.02735562310033,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Best Lineup Label"
+                }
+              },
+              "queryRef": "_Measures.Best Lineup Label",
+              "nativeQueryRef": "Best Lineup Label"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "96e4d6143ac72918a752",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Best Lineup Label"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
+  "name": "p9v04",
+  "position": {
+    "x": 0,
+    "y": 302.4924012158055,
+    "z": 4000,
+    "height": 400,
+    "width": 1280,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_lineup"
+                    }
+                  },
+                  "Property": "group_name"
+                }
+              },
+              "queryRef": "dim_lineup.group_name",
+              "nativeQueryRef": "group_name"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_team"
+                    }
+                  },
+                  "Property": "team_name"
+                }
+              },
+              "queryRef": "dim_team.team_name",
+              "nativeQueryRef": "team_name"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_lineup_performance"
+                    }
+                  },
+                  "Property": "minutes"
+                }
+              },
+              "queryRef": "fact_lineup_performance.minutes",
+              "nativeQueryRef": "minutes"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_lineup_performance"
+                    }
+                  },
+                  "Property": "net_rating"
+                }
+              },
+              "queryRef": "fact_lineup_performance.net_rating",
+              "nativeQueryRef": "net_rating"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_lineup_performance"
+                    }
+                  },
+                  "Property": "underused_score"
+                }
+              },
+              "queryRef": "fact_lineup_performance.underused_score",
+              "nativeQueryRef": "underused_score"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_lineup_performance"
+                    }
+                  },
+                  "Property": "lineup_category"
+                }
+              },
+              "queryRef": "fact_lineup_performance.lineup_category",
+              "nativeQueryRef": "lineup_category"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "fact_lineup_performance"
+                  }
+                },
+                "Property": "minutes"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "9114adfc6d9ef088a072",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_lineup"
+              }
+            },
+            "Property": "group_name"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "90d91fe298dbb54fded7",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_lineup_performance"
+              }
+            },
+            "Property": "minutes"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "a92af0561db9a192487a",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_lineup_performance"
+              }
+            },
+            "Property": "net_rating"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "5bb05cdcb286968eb934",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_lineup_performance"
+              }
+            },
+            "Property": "underused_score"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "e33db39c91db83f6ffee",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_lineup_performance"
+              }
+            },
+            "Property": "lineup_category"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "cd5c28e4f99a4c07715d",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_team"
+              }
+            },
+            "Property": "team_name"
+          }
+        },
+        "type": "Categorical"
+      }
+    ]
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 854.22133757043548,
+            "y": 254.8016047203688
+          },
+          "nodeIndex": "_Measures",
+          "nodeLineageTag": "b8b9f3a6-78d5-4543-8017-efea50e204b9",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 363.70167269988031,
+            "y": 459.60320944073783
+          },
+          "nodeIndex": "dim_lineup",
+          "nodeLineageTag": "b22a1f83-8495-4fde-b661-c11454509b2b",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1138.2213375704355,
+            "y": 316.8016047203688
+          },
+          "nodeIndex": "dim_player",
+          "nodeLineageTag": "4c3c7dd3-7ff1-4012-80c4-4026d603598e",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 620.22133757043559,
+            "y": -50
+          },
+          "nodeIndex": "dim_season",
+          "nodeLineageTag": "b7748909-c58e-4268-ad0f-133e17874c5c",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": 235.95542607429729
+          },
+          "nodeIndex": "dim_team",
+          "nodeLineageTag": "23480774-b25c-47ab-97ff-835a39f5284d",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 335.78142115189848,
+            "y": 105.88824017965521
+          },
+          "nodeIndex": "fact_lineup_performance",
+          "nodeLineageTag": "b1951f7e-8478-4632-95f7-8781915ab4b0",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1422.2213375704355,
+            "y": 268.8016047203688
+          },
+          "nodeIndex": "vw_player_chemistry_edges",
+          "nodeLineageTag": "6a37e4d1-86f0-45ba-a94e-c15657134c94",
+          "size": {
+            "height": 272,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1706.2213375704355,
+            "y": 304.8016047203688
+          },
+          "nodeIndex": "vw_player_chemistry_nodes",
+          "nodeLineageTag": "57736ea8-db52-40ff-84d7-697a85441983",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "Toutes les tables",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "Toutes les tables",
+  "defaultDiagram": "Toutes les tables"
+}

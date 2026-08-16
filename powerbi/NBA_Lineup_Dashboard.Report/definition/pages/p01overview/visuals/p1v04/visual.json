@@ -1,0 +1,56 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
+  "name": "p1v04",
+  "position": {
+    "x": 920.429292929293,
+    "y": 89.040404040404042,
+    "z": 4000,
+    "height": 95.25252525252526,
+    "width": 349.949494949495,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "slicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_lineup_performance"
+                    }
+                  },
+                  "Property": "sample_reliability_flag"
+                }
+              },
+              "queryRef": "fact_lineup_performance.sample_reliability_flag",
+              "nativeQueryRef": "sample_reliability_flag",
+              "active": true
+            }
+          ]
+        }
+      }
+    }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "bc63bef717892d88d2b6",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_lineup_performance"
+              }
+            },
+            "Property": "sample_reliability_flag"
+          }
+        },
+        "type": "Categorical"
+      }
+    ]
+  }
+}

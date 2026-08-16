@@ -1,0 +1,88 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
+  "name": "p6v02",
+  "position": {
+    "x": 630,
+    "y": 0,
+    "z": 2000,
+    "height": 340,
+    "width": 650,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "donutChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_lineup_performance"
+                    }
+                  },
+                  "Property": "lineup_category"
+                }
+              },
+              "queryRef": "fact_lineup_performance.lineup_category",
+              "nativeQueryRef": "lineup_category",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Lineups Count"
+                }
+              },
+              "queryRef": "_Measures.Lineups Count",
+              "nativeQueryRef": "Lineups Count"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "dec601724f30f91904f5",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_lineup_performance"
+              }
+            },
+            "Property": "lineup_category"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "4c3a8cc8b8c8fcc9dfe8",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Lineups Count"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

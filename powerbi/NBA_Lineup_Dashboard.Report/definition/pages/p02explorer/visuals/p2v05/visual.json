@@ -1,0 +1,88 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
+  "name": "p2v05",
+  "position": {
+    "x": 629.49494949494954,
+    "y": 519.74747474747471,
+    "z": 5000,
+    "height": 300,
+    "width": 650,
+    "tabOrder": 4000
+  },
+  "visual": {
+    "visualType": "pivotTable",
+    "query": {
+      "queryState": {
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_lineup"
+                    }
+                  },
+                  "Property": "group_name"
+                }
+              },
+              "queryRef": "dim_lineup.group_name",
+              "nativeQueryRef": "group_name",
+              "active": true
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Average Net Rating"
+                }
+              },
+              "queryRef": "_Measures.Average Net Rating",
+              "nativeQueryRef": "Average Net Rating"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "f288f432cac8ef9fd5eb",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_lineup"
+              }
+            },
+            "Property": "group_name"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "e42d1daf34f7f73dc89b",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Average Net Rating"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

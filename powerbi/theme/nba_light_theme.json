@@ -1,0 +1,50 @@
+{
+  "name": "NBA Light Theme",
+  "dataColors": [
+    "#2563EB",
+    "#F97316",
+    "#22C55E",
+    "#EF4444",
+    "#A855F7",
+    "#14B8A6",
+    "#EAB308",
+    "#64748B"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#111827",
+  "tableAccent": "#2563EB",
+  "good": "#16A34A",
+  "neutral": "#F97316",
+  "bad": "#DC2626",
+  "maximum": "#2563EB",
+  "center": "#6B7280",
+  "minimum": "#F3F4F6",
+  "textClasses": {
+    "callout": { "color": "#111827", "fontSize": 32, "fontFace": "Segoe UI Semibold" },
+    "title": { "color": "#111827", "fontSize": 14, "fontFace": "Segoe UI Semibold" },
+    "header": { "color": "#111827", "fontFace": "Segoe UI Semibold" },
+    "label": { "color": "#374151", "fontFace": "Segoe UI" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          { "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }
+        ],
+        "border": [{ "show": true, "color": { "solid": { "color": "#E5E7EB" } } }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          { "color": { "solid": { "color": "#F3F4F6" } }, "transparency": 0 }
+        ]
+      }
+    },
+    "textbox": {
+      "*": {
+        "background": [{ "show": false }]
+      }
+    }
+  }
+}

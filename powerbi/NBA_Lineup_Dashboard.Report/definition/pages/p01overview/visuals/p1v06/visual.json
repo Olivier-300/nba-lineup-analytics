@@ -1,0 +1,55 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
+  "name": "p1v06",
+  "position": {
+    "x": 199.289737654321,
+    "y": 233.98989898989839,
+    "z": 6000,
+    "height": 100,
+    "width": 200,
+    "tabOrder": 5000
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Best Lineup Impact Score"
+                }
+              },
+              "queryRef": "_Measures.Best Lineup Impact Score",
+              "nativeQueryRef": "Best Lineup Impact Score"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "f3414bd935b615e2c4d6",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Best Lineup Impact Score"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

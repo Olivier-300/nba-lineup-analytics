@@ -1,0 +1,49 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "p11teamdetail",
+  "displayName": "Team Detail",
+  "displayOption": "FitToPage",
+  "height": 470,
+  "width": 1280,
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "DrillthroughTeamName",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_team"
+              }
+            },
+            "Property": "team_name"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      }
+    ]
+  },
+  "pageBinding": {
+    "name": "p11teamdetail-binding",
+    "type": "Drillthrough",
+    "parameters": [
+      {
+        "name": "p11teamdetail-param-teamname",
+        "boundFilter": "DrillthroughTeamName",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_team"
+              }
+            },
+            "Property": "team_name"
+          }
+        }
+      }
+    ]
+  },
+  "visibility": "HiddenInViewMode",
+  "type": "Drillthrough"
+}

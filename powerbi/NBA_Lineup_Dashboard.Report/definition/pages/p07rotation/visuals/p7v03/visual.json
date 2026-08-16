@@ -1,0 +1,55 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
+  "name": "p7v03",
+  "position": {
+    "x": 2.9179331306990881,
+    "y": 399.75683890577511,
+    "z": 3000,
+    "height": 100,
+    "width": 250,
+    "tabOrder": 2000
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Rotation Concentration"
+                }
+              },
+              "queryRef": "_Measures.Rotation Concentration",
+              "nativeQueryRef": "Rotation Concentration"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "f5ab1d9e94cbeab2a468",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Rotation Concentration"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

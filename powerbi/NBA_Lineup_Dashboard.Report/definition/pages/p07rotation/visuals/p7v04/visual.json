@@ -1,0 +1,121 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
+  "name": "p7v04",
+  "position": {
+    "x": 259.69604863221883,
+    "y": 399.75683890577511,
+    "z": 4000,
+    "height": 320,
+    "width": 1020,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "pivotTable",
+    "query": {
+      "queryState": {
+        "Columns": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_lineup_performance"
+                    }
+                  },
+                  "Property": "group_quantity"
+                }
+              },
+              "queryRef": "fact_lineup_performance.group_quantity",
+              "nativeQueryRef": "group_quantity",
+              "active": true
+            }
+          ]
+        },
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_team"
+                    }
+                  },
+                  "Property": "team_name"
+                }
+              },
+              "queryRef": "dim_team.team_name",
+              "nativeQueryRef": "team_name",
+              "active": true
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Average Lineup Impact Score"
+                }
+              },
+              "queryRef": "_Measures.Average Lineup Impact Score",
+              "nativeQueryRef": "Average Lineup Impact Score"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "477ebb9b610435bf7eeb",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_lineup_performance"
+              }
+            },
+            "Property": "group_quantity"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "4760f2e1452d71d0b502",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_team"
+              }
+            },
+            "Property": "team_name"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "6ed116245f58e56842ca",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Average Lineup Impact Score"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

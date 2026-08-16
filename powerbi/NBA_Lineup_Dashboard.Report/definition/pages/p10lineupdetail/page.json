@@ -1,0 +1,49 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "p10lineupdetail",
+  "displayName": "Lineup Detail",
+  "displayOption": "FitToPage",
+  "height": 470,
+  "width": 1280,
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "DrillthroughLineupGroup",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_lineup"
+              }
+            },
+            "Property": "group_name"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "Drillthrough"
+      }
+    ]
+  },
+  "pageBinding": {
+    "name": "p10lineupdetail-binding",
+    "type": "Drillthrough",
+    "parameters": [
+      {
+        "name": "p10lineupdetail-param-groupname",
+        "boundFilter": "DrillthroughLineupGroup",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_lineup"
+              }
+            },
+            "Property": "group_name"
+          }
+        }
+      }
+    ]
+  },
+  "visibility": "HiddenInViewMode",
+  "type": "Drillthrough"
+}

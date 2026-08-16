@@ -1,0 +1,144 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
+  "name": "p1v11",
+  "position": {
+    "x": 0,
+    "y": 606.71717171717171,
+    "z": 11000,
+    "height": 213.28282828282829,
+    "width": 1279.6969696969697,
+    "tabOrder": 10000
+  },
+  "visual": {
+    "visualType": "pivotTable",
+    "query": {
+      "queryState": {
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_team"
+                    }
+                  },
+                  "Property": "team_name"
+                }
+              },
+              "queryRef": "dim_team.team_name",
+              "nativeQueryRef": "team_name",
+              "active": true
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Average Lineup Impact Score"
+                }
+              },
+              "queryRef": "_Measures.Average Lineup Impact Score",
+              "nativeQueryRef": "Average Lineup Impact Score"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Average Net Rating"
+                }
+              },
+              "queryRef": "_Measures.Average Net Rating",
+              "nativeQueryRef": "Average Net Rating"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Reliable Lineups Count"
+                }
+              },
+              "queryRef": "_Measures.Reliable Lineups Count",
+              "nativeQueryRef": "Reliable Lineups Count"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "2438b28f3d7fb5cd09db",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_team"
+              }
+            },
+            "Property": "team_name"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "9cdfa6dc39c5be237cb6",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Average Lineup Impact Score"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "3f52a003f01b1494df95",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Average Net Rating"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "becbb09f8eb72c5d0521",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Reliable Lineups Count"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

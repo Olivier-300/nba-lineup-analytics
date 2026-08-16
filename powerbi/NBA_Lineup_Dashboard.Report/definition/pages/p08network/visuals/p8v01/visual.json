@@ -1,0 +1,184 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
+  "name": "p8v01",
+  "position": {
+    "x": 0,
+    "y": 18.480243161094226,
+    "z": 1000,
+    "height": 660,
+    "width": 620,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_player_chemistry_nodes"
+                    }
+                  },
+                  "Property": "player_name"
+                }
+              },
+              "queryRef": "vw_player_chemistry_nodes.player_name",
+              "nativeQueryRef": "player_name"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_player_chemistry_nodes"
+                    }
+                  },
+                  "Property": "team"
+                }
+              },
+              "queryRef": "vw_player_chemistry_nodes.team",
+              "nativeQueryRef": "team"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_player_chemistry_nodes"
+                    }
+                  },
+                  "Property": "total_minutes"
+                }
+              },
+              "queryRef": "vw_player_chemistry_nodes.total_minutes",
+              "nativeQueryRef": "total_minutes"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_player_chemistry_nodes"
+                    }
+                  },
+                  "Property": "avg_net_rating"
+                }
+              },
+              "queryRef": "vw_player_chemistry_nodes.avg_net_rating",
+              "nativeQueryRef": "avg_net_rating"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_player_chemistry_nodes"
+                    }
+                  },
+                  "Property": "avg_chemistry_score"
+                }
+              },
+              "queryRef": "vw_player_chemistry_nodes.avg_chemistry_score",
+              "nativeQueryRef": "avg_chemistry_score"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "vw_player_chemistry_nodes"
+                  }
+                },
+                "Property": "avg_chemistry_score"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "d6a6419d4131df15cac1",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "vw_player_chemistry_nodes"
+              }
+            },
+            "Property": "player_name"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "4b9d2b835805070abb57",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "vw_player_chemistry_nodes"
+              }
+            },
+            "Property": "team"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "90b76b535287aaef1728",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "vw_player_chemistry_nodes"
+              }
+            },
+            "Property": "total_minutes"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "3437844caab98c530f82",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "vw_player_chemistry_nodes"
+              }
+            },
+            "Property": "avg_net_rating"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "10ac9a616cfbfab4dddc",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "vw_player_chemistry_nodes"
+              }
+            },
+            "Property": "avg_chemistry_score"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

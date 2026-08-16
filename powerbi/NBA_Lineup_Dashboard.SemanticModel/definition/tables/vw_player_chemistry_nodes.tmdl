@@ -1,0 +1,41 @@
+table vw_player_chemistry_nodes
+	lineageTag: 57736ea8-db52-40ff-84d7-697a85441983
+
+	column player_name
+		dataType: string
+		lineageTag: b88b1bb8-da5c-42c2-b94a-6636b39aa39f
+		sourceColumn: player_name
+
+	column team
+		dataType: string
+		lineageTag: 9ca6d3fc-9f8e-432e-84f9-2e6cef70d88c
+		sourceColumn: team
+
+	column total_minutes
+		dataType: double
+		lineageTag: 908070dd-33a5-4ade-9cfa-fb75f5135593
+		summarizeBy: average
+		sourceColumn: total_minutes
+
+	column avg_net_rating
+		dataType: double
+		lineageTag: 1b16c8d3-f157-4e65-abb8-b649d422ca8c
+		summarizeBy: average
+		sourceColumn: avg_net_rating
+
+	column avg_chemistry_score
+		dataType: double
+		lineageTag: 86d841a7-d052-4dc0-8727-186c5efa01e2
+		summarizeBy: average
+		sourceColumn: avg_chemistry_score
+
+	partition vw_player_chemistry_nodes-partition = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\\Users\\olivi\\Documents\\repos\\NBA_Lineup_Analytics_Platform\\data\\exports_powerbi\\vw_player_chemistry_nodes.csv"),[Delimiter=",", Columns=5, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"player_name", type text}, {"team", type text}, {"total_minutes", type number}, {"avg_net_rating", type number}, {"avg_chemistry_score", type number}})
+				in
+				    #"Changed Type"
+

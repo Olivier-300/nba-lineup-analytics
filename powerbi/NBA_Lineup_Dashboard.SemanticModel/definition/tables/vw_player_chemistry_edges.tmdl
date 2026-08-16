@@ -1,0 +1,56 @@
+table vw_player_chemistry_edges
+	lineageTag: 6a37e4d1-86f0-45ba-a94e-c15657134c94
+
+	column source_player
+		dataType: string
+		lineageTag: 324a7743-0694-4dc4-845b-8228d4c25888
+		sourceColumn: source_player
+
+	column target_player
+		dataType: string
+		lineageTag: dbf48c5c-f856-4737-86e8-396c16050550
+		sourceColumn: target_player
+
+	column team
+		dataType: string
+		lineageTag: b606ef66-b77b-474c-aaa8-1648bf1b58ea
+		sourceColumn: team
+
+	column season
+		dataType: string
+		lineageTag: 7c99352e-d07d-4510-8a3a-d546e114a647
+		sourceColumn: season
+
+	column season_type
+		dataType: string
+		lineageTag: 3fac6bb0-7720-43eb-ba69-22037669d89e
+		sourceColumn: season_type
+
+	column minutes
+		dataType: double
+		lineageTag: c51570cb-5d79-446e-b55a-9dcb75352cd6
+		summarizeBy: average
+		sourceColumn: minutes
+
+	column net_rating
+		dataType: double
+		lineageTag: 3062aaf5-63a6-4b64-9359-1b4a00239012
+		summarizeBy: average
+		sourceColumn: net_rating
+
+	column chemistry_score
+		dataType: double
+		lineageTag: 66099e31-f754-46eb-a648-370f25589103
+		summarizeBy: average
+		sourceColumn: chemistry_score
+
+	partition vw_player_chemistry_edges-partition = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\\Users\\olivi\\Documents\\repos\\NBA_Lineup_Analytics_Platform\\data\\exports_powerbi\\vw_player_chemistry_edges.csv"),[Delimiter=",", Columns=8, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"source_player", type text}, {"target_player", type text}, {"team", type text}, {"season", type text}, {"season_type", type text}, {"minutes", type number}, {"net_rating", type number}, {"chemistry_score", type number}})
+				in
+				    #"Changed Type"
+

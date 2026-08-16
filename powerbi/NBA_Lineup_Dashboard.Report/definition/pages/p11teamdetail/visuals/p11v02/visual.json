@@ -1,0 +1,135 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
+  "name": "p11v02",
+  "position": {
+    "x": 0,
+    "y": 150,
+    "z": 2000,
+    "height": 300,
+    "width": 1280,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_lineup"
+                    }
+                  },
+                  "Property": "group_name"
+                }
+              },
+              "queryRef": "dim_lineup.group_name",
+              "nativeQueryRef": "group_name"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_lineup_performance"
+                    }
+                  },
+                  "Property": "group_quantity"
+                }
+              },
+              "queryRef": "fact_lineup_performance.group_quantity",
+              "nativeQueryRef": "group_quantity"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_lineup_performance"
+                    }
+                  },
+                  "Property": "minutes"
+                }
+              },
+              "queryRef": "fact_lineup_performance.minutes",
+              "nativeQueryRef": "minutes"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_lineup_performance"
+                    }
+                  },
+                  "Property": "off_rating"
+                }
+              },
+              "queryRef": "fact_lineup_performance.off_rating",
+              "nativeQueryRef": "off_rating"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_lineup_performance"
+                    }
+                  },
+                  "Property": "def_rating"
+                }
+              },
+              "queryRef": "fact_lineup_performance.def_rating",
+              "nativeQueryRef": "def_rating"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_lineup_performance"
+                    }
+                  },
+                  "Property": "net_rating"
+                }
+              },
+              "queryRef": "fact_lineup_performance.net_rating",
+              "nativeQueryRef": "net_rating"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_lineup_performance"
+                    }
+                  },
+                  "Property": "lineup_impact_score"
+                }
+              },
+              "queryRef": "fact_lineup_performance.lineup_impact_score",
+              "nativeQueryRef": "lineup_impact_score"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_lineup_performance"
+                    }
+                  },
+                  "Property": "sample_reliability_flag"
+                }
+              },
+              "queryRef": "fact_lineup_performance.sample_reliability_flag",
+              "nativeQueryRef": "sample_reliability_flag"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

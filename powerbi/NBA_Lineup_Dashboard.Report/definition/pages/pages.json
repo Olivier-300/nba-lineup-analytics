@@ -1,0 +1,19 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/pagesMetadata/1.1.0/schema.json",
+  "pageOrder": [
+    "p01overview",
+    "p02explorer",
+    "p03duos",
+    "p04trios",
+    "p05underused",
+    "p06profile",
+    "p07rotation",
+    "p08network",
+    "p09insights",
+    "p13definitions",
+    "p10lineupdetail",
+    "p11teamdetail",
+    "p12tooltip"
+  ],
+  "activePageName": "p10lineupdetail"
+}

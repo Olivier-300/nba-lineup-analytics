@@ -1,0 +1,101 @@
+table dim_lineup
+	lineageTag: b22a1f83-8495-4fde-b661-c11454509b2b
+
+	column lineup_id
+		dataType: string
+		isHidden
+		lineageTag: b523eff2-9389-4ba7-b00b-b2e9111d363d
+		sourceColumn: lineup_id
+
+	column group_id
+		dataType: string
+		isHidden
+		lineageTag: 40d33706-ccc9-44e3-8de8-95d2edcfe814
+		sourceColumn: group_id
+
+	column group_name
+		dataType: string
+		lineageTag: 7b4cd3d0-5dd9-4da1-86bd-5d54edd10a12
+		sourceColumn: group_name
+
+	column group_quantity
+		dataType: int64
+		lineageTag: 4cb1fa02-4e4a-4ec7-bf39-f266e77dc100
+		summarizeBy: none
+		sourceColumn: group_quantity
+
+	column player_1_id
+		dataType: int64
+		isHidden
+		lineageTag: fe1a01a5-ad45-4af8-959d-0f8a3af4e8ef
+		summarizeBy: none
+		sourceColumn: player_1_id
+
+	column player_2_id
+		dataType: int64
+		isHidden
+		lineageTag: 9ce0b248-02c6-4c83-a533-01bc9bb50e25
+		summarizeBy: none
+		sourceColumn: player_2_id
+
+	column player_3_id
+		dataType: int64
+		isHidden
+		lineageTag: 4a2293c7-23d4-444a-9145-ad0e276a6aa4
+		summarizeBy: none
+		sourceColumn: player_3_id
+
+	column player_4_id
+		dataType: int64
+		isHidden
+		lineageTag: 048ce58f-212c-4b29-94e0-b092c5980147
+		summarizeBy: none
+		sourceColumn: player_4_id
+
+	column player_5_id
+		dataType: int64
+		isHidden
+		lineageTag: 32630f0c-9062-4a85-8fab-c24e5a138f85
+		summarizeBy: none
+		sourceColumn: player_5_id
+
+	column player_1_name
+		dataType: string
+		isHidden
+		lineageTag: 2c1061b7-d8d2-4c11-ad78-8647955d1563
+		sourceColumn: player_1_name
+
+	column player_2_name
+		dataType: string
+		isHidden
+		lineageTag: f8eaca61-2e6d-4122-a66d-c581c69892aa
+		sourceColumn: player_2_name
+
+	column player_3_name
+		dataType: string
+		isHidden
+		lineageTag: 6594ddf9-6b7d-4fb5-9bac-9e3046cc5c84
+		sourceColumn: player_3_name
+
+	column player_4_name
+		dataType: string
+		isHidden
+		lineageTag: 709488ab-bfb5-45f0-906e-3fbde6a41098
+		sourceColumn: player_4_name
+
+	column player_5_name
+		dataType: string
+		isHidden
+		lineageTag: 0dd36cf5-711e-4867-b564-547a23515b8b
+		sourceColumn: player_5_name
+
+	partition dim_lineup-partition = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\\Users\\olivi\\Documents\\repos\\NBA_Lineup_Analytics_Platform\\data\\exports_powerbi\\dim_lineup.csv"),[Delimiter=",", Columns=14, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"lineup_id", type text}, {"group_id", type text}, {"group_name", type text}, {"group_quantity", Int64.Type}, {"player_1_id", Int64.Type}, {"player_2_id", Int64.Type}, {"player_3_id", Int64.Type}, {"player_4_id", Int64.Type}, {"player_5_id", Int64.Type}, {"player_1_name", type text}, {"player_2_name", type text}, {"player_3_name", type text}, {"player_4_name", type text}, {"player_5_name", type text}})
+				in
+				    #"Changed Type"
+

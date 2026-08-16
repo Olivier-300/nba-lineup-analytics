@@ -1,0 +1,52 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
+  "name": "p13definitionscard08",
+  "position": {
+    "x": 423.3,
+    "y": 520,
+    "z": 7000,
+    "height": 200,
+    "width": 413.3,
+    "tabOrder": 8000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Sample Reliability Flag",
+                    "textStyle": {
+                      "fontSize": "13px",
+                      "fontWeight": "bold",
+                      "fontFamily": "Segoe UI Semibold",
+                      "color": "#2563EB"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Low Sample si minutes < 30. Medium Sample entre 30 et 150. Reliable Sample au-dela de 150 minutes jouees.",
+                    "textStyle": {
+                      "fontSize": "10px",
+                      "fontFamily": "Segoe UI",
+                      "color": "#E5E7EB"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

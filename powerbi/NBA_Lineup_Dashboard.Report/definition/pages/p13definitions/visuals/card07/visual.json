@@ -1,0 +1,52 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
+  "name": "p13definitionscard07",
+  "position": {
+    "x": 0,
+    "y": 520,
+    "z": 6000,
+    "height": 200,
+    "width": 413.3,
+    "tabOrder": 7000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Chemistry Score",
+                    "textStyle": {
+                      "fontSize": "13px",
+                      "fontWeight": "bold",
+                      "fontFamily": "Segoe UI Semibold",
+                      "color": "#2563EB"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "0.55 x Net Rating pondere par les minutes + 0.20 x win_pct + 0.25 x plus_minus, normalise 0-100. Surtout pertinent pour duos/trios.",
+                    "textStyle": {
+                      "fontSize": "10px",
+                      "fontFamily": "Segoe UI",
+                      "color": "#E5E7EB"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
+  "name": "p5v02",
+  "position": {
+    "x": 252.88753799392097,
+    "y": 149.78723404255319,
+    "z": 2000,
+    "height": 100,
+    "width": 220,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Best Underused Score"
+                }
+              },
+              "queryRef": "_Measures.Best Underused Score",
+              "nativeQueryRef": "Best Underused Score"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "6cdf9bc9ccf5c4171ebe",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Best Underused Score"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

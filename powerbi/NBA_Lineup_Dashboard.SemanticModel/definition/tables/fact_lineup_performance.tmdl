@@ -1,0 +1,222 @@
+table fact_lineup_performance
+	lineageTag: b1951f7e-8478-4632-95f7-8781915ab4b0
+
+	column lineup_perf_id
+		dataType: string
+		isHidden
+		lineageTag: 3e1d674d-209f-4d37-935d-9771da67320c
+		sourceColumn: lineup_perf_id
+
+	column lineup_id
+		dataType: string
+		isHidden
+		lineageTag: 83f7b8e9-f2fa-4712-8074-6041be69b648
+		sourceColumn: lineup_id
+
+	column team_id
+		dataType: int64
+		isHidden
+		lineageTag: b91333a6-b839-4ccc-94cd-77365b98c9e4
+		summarizeBy: none
+		sourceColumn: team_id
+
+	column season_id
+		dataType: int64
+		isHidden
+		lineageTag: ab350ecb-d41c-45db-b9d9-7f60c3f119fe
+		summarizeBy: none
+		sourceColumn: season_id
+
+	column season_type
+		dataType: string
+		lineageTag: 5bf97738-7216-456f-a805-63ce41fac205
+		sourceColumn: season_type
+
+	column group_quantity
+		dataType: int64
+		lineageTag: 6cd109b3-bd1d-4ae0-9bfc-bb4bce717a95
+		summarizeBy: none
+		sourceColumn: group_quantity
+
+	column games_played
+		dataType: int64
+		lineageTag: b2fcd062-afd9-458b-9696-90a58632264e
+		summarizeBy: none
+		sourceColumn: games_played
+
+	column wins
+		dataType: int64
+		lineageTag: ab3c299f-f9d9-4684-be96-283808565b5d
+		summarizeBy: none
+		sourceColumn: wins
+
+	column losses
+		dataType: int64
+		lineageTag: 54a6397f-ebba-4d51-b374-55c0dd7eb948
+		summarizeBy: none
+		sourceColumn: losses
+
+	column win_pct
+		dataType: double
+		lineageTag: 8a20e34a-23b6-4fb8-88f1-f6663bc93d30
+		summarizeBy: average
+		sourceColumn: win_pct
+
+	column minutes
+		dataType: double
+		lineageTag: 709adb71-557c-410b-a458-473b1d79e169
+		summarizeBy: average
+		sourceColumn: minutes
+
+	column off_rating
+		dataType: double
+		lineageTag: c5cf2496-6595-40b3-b031-b5776ba3c9f3
+		summarizeBy: average
+		sourceColumn: off_rating
+
+	column def_rating
+		dataType: double
+		lineageTag: f7913006-c57f-404a-a645-92fa0f07cebe
+		summarizeBy: average
+		sourceColumn: def_rating
+
+	column net_rating
+		dataType: double
+		lineageTag: 40bb9acb-139b-4828-b871-70f731bade96
+		summarizeBy: average
+		sourceColumn: net_rating
+
+	column ast_pct
+		dataType: double
+		lineageTag: b374b184-0553-47e7-999d-05a0f1c11c43
+		summarizeBy: average
+		sourceColumn: ast_pct
+
+	column ast_to
+		dataType: double
+		lineageTag: 464e9b76-f595-40c3-aeec-76a1a003362e
+		summarizeBy: average
+		sourceColumn: ast_to
+
+	column ast_ratio
+		dataType: double
+		lineageTag: c60462c7-6800-4d5c-93a5-853694c7bcb3
+		summarizeBy: average
+		sourceColumn: ast_ratio
+
+	column oreb_pct
+		dataType: double
+		lineageTag: ce2a1d09-7434-4cb7-88e7-d52c67ac33c3
+		summarizeBy: average
+		sourceColumn: oreb_pct
+
+	column dreb_pct
+		dataType: double
+		lineageTag: 6062c2ca-12b7-43de-96c3-3b2cc5f91295
+		summarizeBy: average
+		sourceColumn: dreb_pct
+
+	column reb_pct
+		dataType: double
+		lineageTag: 2b035e50-b08e-47ef-8d56-52ad2c9663a9
+		summarizeBy: average
+		sourceColumn: reb_pct
+
+	column tm_tov_pct
+		dataType: double
+		lineageTag: fdc5ee4f-6138-499d-868f-88ce268577e7
+		summarizeBy: average
+		sourceColumn: tm_tov_pct
+
+	column efg_pct
+		dataType: double
+		lineageTag: 24960064-f2e5-4d5e-ae4a-f7300e2c2809
+		summarizeBy: average
+		sourceColumn: efg_pct
+
+	column ts_pct
+		dataType: double
+		lineageTag: 0e290af3-9b7c-4171-8cd9-c1b94594f5c1
+		summarizeBy: average
+		sourceColumn: ts_pct
+
+	column pace
+		dataType: double
+		lineageTag: 0a46d466-5473-4ec6-998b-26ccc77eca58
+		summarizeBy: average
+		sourceColumn: pace
+
+	column pie
+		dataType: double
+		lineageTag: 700df17f-ca2a-4525-8877-3cfbea9a5b96
+		summarizeBy: average
+		sourceColumn: pie
+
+	column plus_minus
+		dataType: double
+		lineageTag: f4166d6e-6436-44bd-a87e-d83970fc79ea
+		summarizeBy: average
+		sourceColumn: plus_minus
+
+	column lineup_impact_score
+		dataType: double
+		lineageTag: 1825bcf7-85a9-4bf5-bee4-34800eb16761
+		summarizeBy: average
+		sourceColumn: lineup_impact_score
+
+	column stability_score
+		dataType: double
+		lineageTag: 5f8b0182-4d69-419c-a7ae-2fdea0dcfdf3
+		summarizeBy: average
+		sourceColumn: stability_score
+
+	column underused_score
+		dataType: double
+		lineageTag: 3b3e5dad-3c7e-4cad-a6e2-2220d4b20926
+		summarizeBy: average
+		sourceColumn: underused_score
+
+	column two_way_balance_score
+		dataType: double
+		lineageTag: c1c2bdb7-acdb-47e2-9233-36617463ff41
+		summarizeBy: average
+		sourceColumn: two_way_balance_score
+
+	column offensive_score
+		dataType: double
+		lineageTag: e0e920d6-703f-43f2-bf35-6bd4717179e6
+		summarizeBy: average
+		sourceColumn: offensive_score
+
+	column defensive_score
+		dataType: double
+		lineageTag: 407bccd2-895e-4666-918d-fae3d1240030
+		summarizeBy: average
+		sourceColumn: defensive_score
+
+	column chemistry_score
+		dataType: double
+		lineageTag: d209c27b-0213-414d-925e-0a6ed2aaf1e3
+		summarizeBy: average
+		sourceColumn: chemistry_score
+
+	column sample_reliability_flag
+		dataType: string
+		lineageTag: 23bd63c4-cb8e-49a5-85c4-a1279d36d918
+		sourceColumn: sample_reliability_flag
+
+	column lineup_category
+		dataType: string
+		lineageTag: 743ae167-3229-41a6-b9c2-a0751ea5fd02
+		sourceColumn: lineup_category
+
+	partition fact_lineup_performance-partition = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\\Users\\olivi\\Documents\\repos\\NBA_Lineup_Analytics_Platform\\data\\exports_powerbi\\fact_lineup_performance.csv"),[Delimiter=",", Columns=35, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"lineup_perf_id", type text}, {"lineup_id", type text}, {"team_id", Int64.Type}, {"season_id", Int64.Type}, {"season_type", type text}, {"group_quantity", Int64.Type}, {"games_played", Int64.Type}, {"wins", Int64.Type}, {"losses", Int64.Type}, {"win_pct", type number}, {"minutes", type number}, {"off_rating", type number}, {"def_rating", type number}, {"net_rating", type number}, {"ast_pct", type number}, {"ast_to", type number}, {"ast_ratio", type number}, {"oreb_pct", type number}, {"dreb_pct", type number}, {"reb_pct", type number}, {"tm_tov_pct", type number}, {"efg_pct", type number}, {"ts_pct", type number}, {"pace", type number}, {"pie", type number}, {"plus_minus", type number}, {"lineup_impact_score", type number}, {"stability_score", type number}, {"underused_score", type number}, {"two_way_balance_score", type number}, {"offensive_score", type number}, {"defensive_score", type number}, {"chemistry_score", type number}, {"sample_reliability_flag", type text}, {"lineup_category", type text}})
+				in
+				    #"Changed Type"
+

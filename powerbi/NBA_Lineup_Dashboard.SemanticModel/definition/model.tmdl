@@ -1,0 +1,21 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["dim_team", "dim_player", "dim_season", "dim_lineup", "fact_lineup_performance", "vw_player_chemistry_edges", "vw_player_chemistry_nodes", "_Measures"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table dim_team
+ref table dim_player
+ref table dim_season
+ref table dim_lineup
+ref table fact_lineup_performance
+ref table vw_player_chemistry_edges
+ref table vw_player_chemistry_nodes
+ref table _Measures
+

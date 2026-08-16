@@ -1,0 +1,12 @@
+relationship 582dcb11-bd97-4516-baa8-f255ca1bd3d0
+	fromColumn: fact_lineup_performance.team_id
+	toColumn: dim_team.team_id
+
+relationship 8479a7b3-6211-436d-872a-8b04fc65a7bb
+	fromColumn: fact_lineup_performance.season_id
+	toColumn: dim_season.season_id
+
+relationship 09f4f839-5b45-4a25-914e-eb88de440cfa
+	fromColumn: fact_lineup_performance.lineup_id
+	toColumn: dim_lineup.lineup_id
+

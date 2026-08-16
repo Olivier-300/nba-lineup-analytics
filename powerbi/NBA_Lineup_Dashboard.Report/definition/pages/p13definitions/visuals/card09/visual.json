@@ -1,0 +1,52 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
+  "name": "p13definitionscard09",
+  "position": {
+    "x": 846.6,
+    "y": 520,
+    "z": 8000,
+    "height": 200,
+    "width": 413.3,
+    "tabOrder": 9000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Lineup Category",
+                    "textStyle": {
+                      "fontSize": "13px",
+                      "fontWeight": "bold",
+                      "fontFamily": "Segoe UI Semibold",
+                      "color": "#2563EB"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Elite Lineup, Underused Gem, High Usage / Low Impact, Offensive Firepower, Defensive Anchor ou Balanced Lineup, selon les quantiles q30/q70 de la cohorte.",
+                    "textStyle": {
+                      "fontSize": "10px",
+                      "fontFamily": "Segoe UI",
+                      "color": "#E5E7EB"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

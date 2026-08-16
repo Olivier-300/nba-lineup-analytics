@@ -1,0 +1,63 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
+  "name": "p1v03",
+  "position": {
+    "x": 620.17676767676767,
+    "y": 90.075757575757578,
+    "z": 3000,
+    "height": 94.217171717171723,
+    "width": 300.25252525252529,
+    "tabOrder": 2000
+  },
+  "visual": {
+    "visualType": "slicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_lineup_performance"
+                    }
+                  },
+                  "Property": "group_quantity"
+                }
+              },
+              "queryRef": "fact_lineup_performance.group_quantity",
+              "nativeQueryRef": "group_quantity",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "general": [
+        {
+          "properties": {}
+        }
+      ]
+    }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "f656eb08d88b73dd6433",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_lineup_performance"
+              }
+            },
+            "Property": "group_quantity"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

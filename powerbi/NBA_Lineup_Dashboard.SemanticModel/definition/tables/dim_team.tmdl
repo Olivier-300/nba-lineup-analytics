@@ -1,0 +1,40 @@
+table dim_team
+	lineageTag: 23480774-b25c-47ab-97ff-835a39f5284d
+
+	column team_id
+		dataType: int64
+		isHidden
+		lineageTag: a2632f84-2789-459f-bf7c-ae9621af0fd2
+		summarizeBy: none
+		sourceColumn: team_id
+
+	column team_name
+		dataType: string
+		lineageTag: 895425c9-c796-4bc5-8f96-0efbde77ee01
+		sourceColumn: team_name
+
+	column team_abbreviation
+		dataType: string
+		lineageTag: 008d5884-8ae5-4948-afc7-905efe507ed9
+		sourceColumn: team_abbreviation
+
+	column city
+		dataType: string
+		lineageTag: 64524ff1-b17b-4f09-892b-8ac0e6c6e528
+		sourceColumn: city
+
+	column conference
+		dataType: string
+		lineageTag: 2d5f2a46-b718-4468-bbec-4a6d9da9d8dc
+		sourceColumn: conference
+
+	partition dim_team-partition = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\\Users\\olivi\\Documents\\repos\\NBA_Lineup_Analytics_Platform\\data\\exports_powerbi\\dim_team.csv"),[Delimiter=",", Columns=5, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"team_id", Int64.Type}, {"team_name", type text}, {"team_abbreviation", type text}, {"city", type text}, {"conference", type text}})
+				in
+				    #"Changed Type"
+

@@ -1,0 +1,75 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
+  "name": "p3v05",
+  "position": {
+    "x": 0,
+    "y": 360,
+    "z": 5000,
+    "height": 300,
+    "width": 620,
+    "tabOrder": 4000
+  },
+  "visual": {
+    "visualType": "pivotTable",
+    "query": {
+      "queryState": {
+        "Columns": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_player_chemistry_edges"
+                    }
+                  },
+                  "Property": "target_player"
+                }
+              },
+              "queryRef": "vw_player_chemistry_edges.target_player",
+              "nativeQueryRef": "target_player",
+              "active": true
+            }
+          ]
+        },
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_player_chemistry_edges"
+                    }
+                  },
+                  "Property": "source_player"
+                }
+              },
+              "queryRef": "vw_player_chemistry_edges.source_player",
+              "nativeQueryRef": "source_player",
+              "active": true
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_player_chemistry_edges"
+                    }
+                  },
+                  "Property": "net_rating"
+                }
+              },
+              "queryRef": "vw_player_chemistry_edges.net_rating",
+              "nativeQueryRef": "net_rating"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

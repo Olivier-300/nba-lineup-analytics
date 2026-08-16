@@ -1,0 +1,282 @@
+table _Measures
+	lineageTag: b8b9f3a6-78d5-4543-8017-efea50e204b9
+
+	measure 'Total Minutes' = SUM ( fact_lineup_performance[minutes] )
+		formatString: #,0
+		displayFolder: Base
+		lineageTag: fbee634b-5640-489c-a8f9-c8491810ceef
+
+	measure 'Lineups Count' = COUNTROWS ( fact_lineup_performance )
+		formatString: #,0
+		displayFolder: Base
+		lineageTag: 7e9b672e-d351-483f-a5bf-e2027076c808
+
+	measure 'Teams Count' = DISTINCTCOUNT ( fact_lineup_performance[team_id] )
+		formatString: #,0
+		displayFolder: Base
+		lineageTag: 2d41e0d7-946f-48ac-bc73-9f61248615b4
+
+	measure 'Players Count' = DISTINCTCOUNT ( dim_player[player_id] )
+		formatString: #,0
+		displayFolder: Base
+		lineageTag: bc9b4901-830b-482b-9121-e507c285b3cf
+
+	measure 'Average Net Rating' = AVERAGE ( fact_lineup_performance[net_rating] )
+		formatString: 0.0
+		displayFolder: Base
+		lineageTag: 42d23567-2140-4b4c-ae0a-53fefd9b09e9
+
+	measure 'Average Offensive Rating' = AVERAGE ( fact_lineup_performance[off_rating] )
+		formatString: 0.0
+		displayFolder: Base
+		lineageTag: 25105dc4-3d64-4c0b-80d3-4aabdb752216
+
+	measure 'Average Defensive Rating' = AVERAGE ( fact_lineup_performance[def_rating] )
+		formatString: 0.0
+		displayFolder: Base
+		lineageTag: 71c89cde-876f-48e5-af26-b03649b47bf9
+
+	measure 'Average Lineup Impact Score' = AVERAGE ( fact_lineup_performance[lineup_impact_score] )
+		formatString: 0.0
+		displayFolder: Base
+		lineageTag: ece1f0df-bccc-41bd-8b91-5c5fb3f8c213
+
+	measure 'Average Chemistry Score' = AVERAGE ( fact_lineup_performance[chemistry_score] )
+		formatString: 0.0
+		displayFolder: Base
+		lineageTag: eac7c2a2-0bf3-44b8-bf9f-15afbfad7225
+
+	measure 'Average Stability Score' = AVERAGE ( fact_lineup_performance[stability_score] )
+		formatString: 0.0
+		displayFolder: Base
+		lineageTag: 4beb9044-b61e-4211-ae9b-dd6722cb49aa
+
+	measure 'Average Two-Way Balance Score' = AVERAGE ( fact_lineup_performance[two_way_balance_score] )
+		formatString: 0.0
+		displayFolder: Base
+		lineageTag: f2f777ff-3717-4db4-baf8-0a9269439815
+
+	measure 'Average Offensive Score' = AVERAGE ( fact_lineup_performance[offensive_score] )
+		formatString: 0.0
+		displayFolder: Base
+		lineageTag: 86b62358-fccc-46b4-a210-540c1840eb8e
+
+	measure 'Average Defensive Score' = AVERAGE ( fact_lineup_performance[defensive_score] )
+		formatString: 0.0
+		displayFolder: Base
+		lineageTag: cdbe3422-5111-4b35-a2fb-4c76065e3d9a
+
+	measure 'Best Net Rating' = MAX ( fact_lineup_performance[net_rating] )
+		formatString: 0.0
+		displayFolder: KPI Best
+		lineageTag: cdbf621a-7137-4101-8d08-84a3bfc567f6
+
+	measure 'Best Lineup Impact Score' = MAX ( fact_lineup_performance[lineup_impact_score] )
+		formatString: 0.0
+		displayFolder: KPI Best
+		lineageTag: af85d006-f21e-4ff1-8622-d93f4a57edae
+
+	measure 'Best Chemistry Score' = MAX ( fact_lineup_performance[chemistry_score] )
+		formatString: 0.0
+		displayFolder: KPI Best
+		lineageTag: be0efef4-06eb-4972-9ea3-ea1f41977c0d
+
+	measure 'Best Underused Score' = MAX ( fact_lineup_performance[underused_score] )
+		formatString: 0.0
+		displayFolder: KPI Best
+		lineageTag: 8b8e891e-3d69-4b7f-b604-a99ccb365bcb
+
+	measure 'Best Team Rotation Score' =
+			MAXX (
+			    VALUES ( dim_team[team_id] ),
+			    [Average Lineup Impact Score]
+			)
+		formatString: 0.0
+		displayFolder: KPI Best
+		lineageTag: f9a9531f-9ccc-482c-a0f9-18ff0a63e5d8
+
+	measure 'Reliable Lineups Count' =
+			CALCULATE (
+			    [Lineups Count],
+			    fact_lineup_performance[sample_reliability_flag] = "Reliable Sample"
+			)
+		formatString: #,0
+		displayFolder: Comptages conditionnels
+		lineageTag: 3a76d81e-8179-43f0-87ff-83a413fea31c
+
+	measure 'Underused Lineups Count' =
+			CALCULATE (
+			    [Lineups Count],
+			    fact_lineup_performance[lineup_category] = "Underused Gem"
+			)
+		formatString: #,0
+		displayFolder: Comptages conditionnels
+		lineageTag: 9ccf24b9-2048-49aa-8418-765b70ecced5
+
+	measure 'Elite Lineups Count' =
+			CALCULATE (
+			    [Lineups Count],
+			    fact_lineup_performance[lineup_category] = "Elite Lineup"
+			)
+		formatString: #,0
+		displayFolder: Comptages conditionnels
+		lineageTag: 32a24cd8-8204-4bcd-93f4-af5d533ded06
+
+	measure 'Lineup Category Count' =
+			CALCULATE (
+			    [Lineups Count],
+			    ALLEXCEPT ( fact_lineup_performance, fact_lineup_performance[lineup_category] )
+			)
+		formatString: #,0
+		displayFolder: Comptages conditionnels
+		lineageTag: 18d2a0ce-b8dc-4c60-8756-b438e6a8371d
+
+	measure 'Rank Lineup Impact' =
+			RANKX (
+			    ALLSELECTED ( dim_lineup[group_name] ),
+			    [Average Lineup Impact Score],
+			    ,
+			    DESC,
+			    DENSE
+			)
+		formatString: 0
+		displayFolder: Classement
+		lineageTag: 0eb47b83-29c8-4bf0-9cae-9daaf13e3c28
+
+	measure 'Rank Chemistry' =
+			RANKX (
+			    ALLSELECTED ( dim_lineup[group_name] ),
+			    [Average Chemistry Score],
+			    ,
+			    DESC,
+			    DENSE
+			)
+		formatString: 0
+		displayFolder: Classement
+		lineageTag: 4f281040-f8f8-4ea7-b8b4-b8ab3781035e
+
+	measure 'Rank Underused' =
+			RANKX (
+			    ALLSELECTED ( dim_lineup[group_name] ),
+			    CALCULATE ( MAX ( fact_lineup_performance[underused_score] ) ),
+			    ,
+			    DESC,
+			    DENSE
+			)
+		formatString: 0
+		displayFolder: Classement
+		lineageTag: 27c44b83-570b-4ebe-a458-578065902a48
+
+	measure 'Rank Team Rotation' =
+			RANKX (
+			    ALLSELECTED ( dim_team[team_name] ),
+			    [Average Lineup Impact Score],
+			    ,
+			    DESC,
+			    DENSE
+			)
+		formatString: 0
+		displayFolder: Classement
+		lineageTag: 424c8db1-f9c5-4429-bad5-ae8deb09d629
+
+	measure 'Selected Season' = SELECTEDVALUE ( dim_season[season_label], "Toutes saisons" )
+		displayFolder: Libelles slicers
+		lineageTag: e832d401-30a0-46e3-b173-37ce6c6b38c5
+
+	measure 'Selected Team' = SELECTEDVALUE ( dim_team[team_name], "Toutes equipes" )
+		displayFolder: Libelles slicers
+		lineageTag: 844a1a00-7ba2-4974-878c-9ac585545140
+
+	measure 'Selected Group Quantity' = SELECTEDVALUE ( fact_lineup_performance[group_quantity], "Toutes tailles" )
+		displayFolder: Libelles slicers
+		lineageTag: d1533f36-0282-4ba7-95d0-6ddc71a40ec6
+
+	measure 'Offensive Rating Benchmark' =
+			CALCULATE (
+			    AVERAGE ( fact_lineup_performance[off_rating] ),
+			    ALLSELECTED ( fact_lineup_performance )
+			)
+		formatString: 0.0
+		displayFolder: Benchmarks
+		lineageTag: 7884ad27-ee10-45df-b38b-171d8fd3a5d5
+
+	measure 'Defensive Rating Benchmark' =
+			CALCULATE (
+			    AVERAGE ( fact_lineup_performance[def_rating] ),
+			    ALLSELECTED ( fact_lineup_performance )
+			)
+		formatString: 0.0
+		displayFolder: Benchmarks
+		lineageTag: 0cb194a1-c8b2-474e-9fb0-61013cfb80e6
+
+	measure 'Net Rating Benchmark' =
+			CALCULATE (
+			    AVERAGE ( fact_lineup_performance[net_rating] ),
+			    ALLSELECTED ( fact_lineup_performance )
+			)
+		formatString: 0.0
+		displayFolder: Benchmarks
+		lineageTag: 1f880b33-747a-46e3-b8ef-0e7be7a79477
+
+	measure 'Best Lineup Label' =
+			VAR TopLineup =
+			    TOPN ( 1, ALLSELECTED ( dim_lineup[group_name] ), [Average Lineup Impact Score], DESC )
+			RETURN
+			    CONCATENATEX ( TopLineup, dim_lineup[group_name], ", " )
+		displayFolder: Storytelling
+		lineageTag: 1f78d7c9-362d-4bff-b700-5c78bf76590b
+
+	measure 'Best Underused Label' =
+			VAR TopUnderused =
+			    TOPN (
+			        1,
+			        ALLSELECTED ( dim_lineup[group_name] ),
+			        CALCULATE ( MAX ( fact_lineup_performance[underused_score] ) ),
+			        DESC
+			    )
+			RETURN
+			    CONCATENATEX ( TopUnderused, dim_lineup[group_name], ", " )
+		displayFolder: Storytelling
+		lineageTag: ec9601bb-b5c8-45a0-9e8b-d46ae36b65ba
+
+	measure 'Rotation Concentration' =
+			DIVIDE (
+			    CALCULATE (
+			        [Total Minutes],
+			        fact_lineup_performance[sample_reliability_flag] = "Reliable Sample"
+			    ),
+			    [Total Minutes]
+			)
+		formatString: 0.0%
+		displayFolder: Storytelling
+		lineageTag: 90db99f7-0365-4f60-a14d-ee6970c349b9
+
+	measure 'Net Rating Color' =
+			SWITCH (
+			    TRUE (),
+			    [Average Net Rating] > 5, "#22C55E",
+			    [Average Net Rating] < -5, "#EF4444",
+			    "#F97316"
+			)
+		displayFolder: Mise en forme conditionnelle
+		lineageTag: e12cbba5-5898-44aa-832c-9bfe2241fe9b
+
+	measure 'Impact KPI Color' = IF ( [Average Lineup Impact Score] >= 60, "#22C55E", "#F97316" )
+		displayFolder: Mise en forme conditionnelle
+		lineageTag: 5ed7a8a9-9154-45b7-90d3-8df973144bcf
+
+	column Value
+		dataType: string
+		isHidden
+		lineageTag: e63ac403-a346-49d7-aecd-aa48a6ae71af
+		summarizeBy: none
+		sourceColumn: Value
+
+	partition _Measures-partition = m
+		mode: import
+		source =
+				let
+				    Source = #table(type table [Value = Text.Type], {{""}})
+				in
+				    Source
+

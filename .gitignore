@@ -1,0 +1,41 @@
+# Environment
+.env
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Data (keep folder structure via .gitkeep, ignore heavy content)
+data/raw/*
+data/processed/*
+data/exports_powerbi/*
+!data/**/.gitkeep
+
+# Power BI working file / local machine artifacts
+powerbi/*.pbix
+**/.pbi/cache.abf
+**/.pbi/localSettings.json
+**/*.pbix.bak
+
+# Leftover zip backups (not source of truth)
+powerbi.zip
+data/exports_powerbi.zip
+
+# Claude Code local settings
+.claude/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log

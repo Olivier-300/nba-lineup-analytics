@@ -1,0 +1,52 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
+  "name": "p13definitionscard05",
+  "position": {
+    "x": 423.3,
+    "y": 310,
+    "z": 4000,
+    "height": 200,
+    "width": 413.3,
+    "tabOrder": 5000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Offensive Score",
+                    "textStyle": {
+                      "fontSize": "13px",
+                      "fontWeight": "bold",
+                      "fontFamily": "Segoe UI Semibold",
+                      "color": "#2563EB"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Melange pondere : off_rating (40%), efg_pct (20%), ts_pct (20%), ast_ratio (10%), pace (10%).",
+                    "textStyle": {
+                      "fontSize": "10px",
+                      "fontFamily": "Segoe UI",
+                      "color": "#E5E7EB"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "left"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

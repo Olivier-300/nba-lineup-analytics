@@ -1,0 +1,37 @@
+table dim_player
+	lineageTag: 4c3c7dd3-7ff1-4012-80c4-4026d603598e
+
+	column player_id
+		dataType: int64
+		isHidden
+		lineageTag: 37e2ea3e-0845-48f7-8825-9f38a0ff7ea8
+		summarizeBy: none
+		sourceColumn: player_id
+
+	column player_name
+		dataType: string
+		lineageTag: 77eacb62-536e-4926-8b2c-b89b8b11a977
+		sourceColumn: player_name
+
+	column is_active
+		dataType: boolean
+		lineageTag: deea8a2a-a5e3-4d50-a368-2c37dab3ba9a
+		sourceColumn: is_active
+
+	column team_id
+		dataType: int64
+		isHidden
+		lineageTag: e365174b-46f6-4319-ac5d-1b08206db22e
+		summarizeBy: none
+		sourceColumn: team_id
+
+	partition dim_player-partition = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\\Users\\olivi\\Documents\\repos\\NBA_Lineup_Analytics_Platform\\data\\exports_powerbi\\dim_player.csv"),[Delimiter=",", Columns=4, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"player_id", Int64.Type}, {"player_name", type text}, {"is_active", type logical}, {"team_id", Int64.Type}})
+				in
+				    #"Changed Type"
+
