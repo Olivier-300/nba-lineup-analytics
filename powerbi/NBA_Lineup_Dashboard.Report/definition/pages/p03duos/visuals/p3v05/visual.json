@@ -3,36 +3,17 @@
   "name": "p3v05",
   "position": {
     "x": 0,
-    "y": 360,
+    "y": 419.209726443769,
     "z": 5000,
     "height": 300,
     "width": 620,
     "tabOrder": 4000
   },
   "visual": {
-    "visualType": "pivotTable",
+    "visualType": "tableEx",
     "query": {
       "queryState": {
-        "Columns": {
-          "projections": [
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "vw_player_chemistry_edges"
-                    }
-                  },
-                  "Property": "target_player"
-                }
-              },
-              "queryRef": "vw_player_chemistry_edges.target_player",
-              "nativeQueryRef": "target_player",
-              "active": true
-            }
-          ]
-        },
-        "Rows": {
+        "Values": {
           "projections": [
             {
               "field": {
@@ -46,13 +27,50 @@
                 }
               },
               "queryRef": "vw_player_chemistry_edges.source_player",
-              "nativeQueryRef": "source_player",
-              "active": true
-            }
-          ]
-        },
-        "Values": {
-          "projections": [
+              "nativeQueryRef": "source_player"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_player_chemistry_edges"
+                    }
+                  },
+                  "Property": "target_player"
+                }
+              },
+              "queryRef": "vw_player_chemistry_edges.target_player",
+              "nativeQueryRef": "target_player"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_player_chemistry_edges"
+                    }
+                  },
+                  "Property": "team"
+                }
+              },
+              "queryRef": "vw_player_chemistry_edges.team",
+              "nativeQueryRef": "team"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_player_chemistry_edges"
+                    }
+                  },
+                  "Property": "minutes"
+                }
+              },
+              "queryRef": "vw_player_chemistry_edges.minutes",
+              "nativeQueryRef": "minutes"
+            },
             {
               "field": {
                 "Column": {
@@ -66,10 +84,87 @@
               },
               "queryRef": "vw_player_chemistry_edges.net_rating",
               "nativeQueryRef": "net_rating"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_player_chemistry_edges"
+                    }
+                  },
+                  "Property": "chemistry_score"
+                }
+              },
+              "queryRef": "vw_player_chemistry_edges.chemistry_score",
+              "nativeQueryRef": "chemistry_score"
             }
           ]
         }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "vw_player_chemistry_edges"
+                  }
+                },
+                "Property": "chemistry_score"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
       }
     }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "29a6fcc1b8e5d645f827",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "vw_player_chemistry_edges"
+              }
+            },
+            "Property": "target_player"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "7da48ff21189e6e07afc",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "vw_player_chemistry_edges"
+              }
+            },
+            "Property": "source_player"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "7fb36a056e80e19e0179",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "vw_player_chemistry_edges"
+              }
+            },
+            "Property": "net_rating"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
   }
 }

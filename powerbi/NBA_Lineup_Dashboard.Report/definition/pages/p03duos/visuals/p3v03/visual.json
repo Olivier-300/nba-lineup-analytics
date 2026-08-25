@@ -3,7 +3,7 @@
   "name": "p3v03",
   "position": {
     "x": 0,
-    "y": 50,
+    "y": 118.66261398176292,
     "z": 3000,
     "height": 300,
     "width": 620,
@@ -52,5 +52,37 @@
         }
       }
     }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "5aadf820effc9587c163",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_lineup"
+              }
+            },
+            "Property": "group_name"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "d647960907ab61115ffd",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Average Chemistry Score"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
   }
 }

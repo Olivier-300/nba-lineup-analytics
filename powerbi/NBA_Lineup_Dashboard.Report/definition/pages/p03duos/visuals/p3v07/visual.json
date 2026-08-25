@@ -3,7 +3,7 @@
   "name": "p3v07",
   "position": {
     "x": 960,
-    "y": 360,
+    "y": 419.209726443769,
     "z": 7000,
     "height": 300,
     "width": 320,
@@ -52,5 +52,37 @@
         }
       }
     }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "0f5da45ee1b4901f7873",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_lineup"
+              }
+            },
+            "Property": "group_name"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "dec2a0428c7b5d2c0ca0",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Average Defensive Score"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
   }
 }

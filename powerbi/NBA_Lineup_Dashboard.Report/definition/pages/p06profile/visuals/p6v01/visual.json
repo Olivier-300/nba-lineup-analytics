@@ -3,7 +3,7 @@
   "name": "p6v01",
   "position": {
     "x": 0,
-    "y": 0,
+    "y": 79.756838905775084,
     "z": 1000,
     "height": 340,
     "width": 620,
@@ -70,5 +70,51 @@
         }
       }
     }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "abc8f82de5f6ae67a2ae",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_lineup"
+              }
+            },
+            "Property": "group_name"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "e6c688b3b4dbe95a97e5",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Average Offensive Rating"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "7f16cd3273a6443b986c",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Average Defensive Rating"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
   }
 }

@@ -39,3 +39,7 @@ table vw_player_chemistry_nodes
 				in
 				    #"Changed Type"
 
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

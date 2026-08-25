@@ -2,8 +2,8 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
   "name": "p3v04",
   "position": {
-    "x": 630,
-    "y": 50,
+    "x": 630.27355623100311,
+    "y": 118.66261398176292,
     "z": 4000,
     "height": 300,
     "width": 650,
@@ -70,5 +70,51 @@
         }
       }
     }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "6e5fb82b854a73cc194f",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_lineup"
+              }
+            },
+            "Property": "group_name"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "d39cba8b78e42bdf3598",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Total Minutes"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "bace46234b1b0172e721",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Average Chemistry Score"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
   }
 }

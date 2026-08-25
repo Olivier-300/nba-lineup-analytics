@@ -99,3 +99,7 @@ table dim_lineup
 				in
 				    #"Changed Type"
 
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

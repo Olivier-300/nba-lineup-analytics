@@ -10,3 +10,11 @@ relationship 09f4f839-5b45-4a25-914e-eb88de440cfa
 	fromColumn: fact_lineup_performance.lineup_id
 	toColumn: dim_lineup.lineup_id
 
+relationship a3d6e0c2-4f1b-4e9a-9c3d-7b2f5a8e6d10
+	fromColumn: vw_player_chemistry_edges.team
+	toColumn: dim_team.team_name
+
+relationship b4e7f1d3-5a2c-4f0b-8d4e-8c3f6b9e7d21
+	fromColumn: vw_player_chemistry_nodes.team
+	toColumn: dim_team.team_name
+

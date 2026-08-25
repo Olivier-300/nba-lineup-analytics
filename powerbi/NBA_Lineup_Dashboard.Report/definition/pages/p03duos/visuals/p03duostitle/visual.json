@@ -21,27 +21,25 @@
                   {
                     "value": "Duo Chemistry",
                     "textStyle": {
-                      "fontSize": "20px",
                       "fontWeight": "bold",
                       "fontFamily": "Segoe UI Semibold",
-                      "color": "#FFFFFF"
+                      "fontSize": "20px",
+                      "color": "#ffffff"
                     }
                   }
-                ],
-                "horizontalTextAlignment": "left"
+                ]
               },
               {
                 "textRuns": [
                   {
                     "value": "Analyse des duos (group_quantity = 2)",
                     "textStyle": {
-                      "fontSize": "11px",
                       "fontFamily": "Segoe UI",
-                      "color": "#9CA3AF"
+                      "fontSize": "11px",
+                      "color": "#9ca3af"
                     }
                   }
-                ],
-                "horizontalTextAlignment": "left"
+                ]
               }
             ]
           }

@@ -2,8 +2,8 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.11.0/schema.json",
   "name": "p3v06",
   "position": {
-    "x": 630,
-    "y": 360,
+    "x": 630.27355623100311,
+    "y": 419.209726443769,
     "z": 6000,
     "height": 300,
     "width": 320,
@@ -52,5 +52,37 @@
         }
       }
     }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "b2418e3487dc2ebf9a35",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_lineup"
+              }
+            },
+            "Property": "group_name"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "07135b8ff6e7717fb1bb",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Average Offensive Score"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
   }
 }

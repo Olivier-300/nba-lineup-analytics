@@ -1,5 +1,5 @@
 {
-  "name": "NBA Dark Theme",
+  "name": "NBA Light Theme",
   "dataColors": [
     "#2563EB",
     "#F97316",
@@ -482,32 +482,32 @@
     "#0D2E25",
     "#54484E"
   ],
-  "background": "#1F2937",
-  "foreground": "#FFFFFF",
+  "background": "#FFFFFF",
+  "foreground": "#111827",
   "tableAccent": "#2563EB",
-  "good": "#22C55E",
+  "good": "#16A34A",
   "neutral": "#F97316",
-  "bad": "#EF4444",
+  "bad": "#DC2626",
   "maximum": "#2563EB",
-  "center": "#9CA3AF",
-  "minimum": "#111827",
+  "center": "#6B7280",
+  "minimum": "#F3F4F6",
   "textClasses": {
     "callout": {
-      "color": "#FFFFFF",
+      "color": "#111827",
       "fontSize": 32,
       "fontFace": "Segoe UI Semibold"
     },
     "title": {
-      "color": "#FFFFFF",
+      "color": "#111827",
       "fontSize": 14,
       "fontFace": "Segoe UI Semibold"
     },
     "header": {
-      "color": "#FFFFFF",
+      "color": "#111827",
       "fontFace": "Segoe UI Semibold"
     },
     "label": {
-      "color": "#E5E7EB",
+      "color": "#374151",
       "fontFace": "Segoe UI"
     }
   },
@@ -518,7 +518,7 @@
           {
             "color": {
               "solid": {
-                "color": "#1F2937"
+                "color": "#FFFFFF"
               }
             },
             "transparency": 0
@@ -526,14 +526,10 @@
         ],
         "border": [
           {
-            "show": false
-          }
-        ],
-        "outspacePane": [
-          {
-            "backgroundColor": {
+            "show": true,
+            "color": {
               "solid": {
-                "color": "#111827"
+                "color": "#E5E7EB"
               }
             }
           }
@@ -546,7 +542,7 @@
           {
             "color": {
               "solid": {
-                "color": "#111827"
+                "color": "#F3F4F6"
               }
             },
             "transparency": 0
