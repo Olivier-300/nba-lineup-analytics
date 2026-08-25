@@ -220,15 +220,18 @@ pages selon `powerbi/dashboard_specifications.md`.
 
 ## Captures Power BI
 
-> A ajouter apres construction du `.pbix` (placer les images dans `docs/img/`).
-
 - Executive Overview
+<img width="1225" height="565" alt="Screenshot 2026-08-17 011110" src="https://github.com/user-attachments/assets/66391326-396b-4238-9951-8dd68ed5150b" />
 - Team Lineup Explorer
+<img width="1227" height="629" alt="Screenshot 2026-08-17 011131" src="https://github.com/user-attachments/assets/2918d609-cae2-484c-bfa3-bcd156eebbd6" />
 - Duo Chemistry
+<img width="1312" height="625" alt="Screenshot 2026-08-17 012124" src="https://github.com/user-attachments/assets/8a22beab-2e44-4f9d-a2f0-9121aa38bd1f" />
 - Underused Gems
+<img width="1305" height="507" alt="Screenshot 2026-08-17 012256" src="https://github.com/user-attachments/assets/08a521a3-8eb8-4646-a75e-684ce8595121" />
 - Offensive vs Defensive Profile
+<img width="1307" height="658" alt="Screenshot 2026-08-17 012546" src="https://github.com/user-attachments/assets/12950fea-8a6d-4b4f-9de3-14e9739640a8" />
 - Player Chemistry Network
-
+<img width="1292" height="596" alt="Screenshot 2026-08-17 012641" src="https://github.com/user-attachments/assets/e28a3171-52e5-48a0-90e5-dceec3d360c0" />
 ---
 
 ## Limites du projet
